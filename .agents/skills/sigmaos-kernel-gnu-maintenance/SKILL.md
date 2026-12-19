@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-gnu-maintenance
-description: Maintain SigmaOS-kernel-gnu (system): SigmaOS Kernel component - Rust implementation
+description: "Maintain SigmaOS-kernel-gnu (system): SigmaOS Kernel component - Rust implementation"
 ---
 
 # SigmaOS-kernel-gnu Maintenance & Parity Skill
