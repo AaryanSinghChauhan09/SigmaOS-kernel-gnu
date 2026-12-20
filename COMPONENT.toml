@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-kernel-gnu"
-description = "SigmaOS Kernel component - Rust implementation"
+description = "Gnu** — Kernel subsystem component for SigmaOS microkernel"
 version = "0.1.0"
 tier = 1
 
