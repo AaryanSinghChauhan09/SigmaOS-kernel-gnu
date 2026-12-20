@@ -1,6 +1,6 @@
 # SigmaOS-kernel-gnu
 
-SigmaOS Kernel component - Rust implementation
+Gnu** — Kernel subsystem component for SigmaOS microkernel.
 
 ## Overview
 
