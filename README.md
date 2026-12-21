@@ -1,36 +1,35 @@
 # SigmaOS-kernel-gnu
 
-> **SigmaOS Kernel — Gnu** — Kernel subsystem component for SigmaOS microkernel.
+**Scaffold component** — a placeholder kernel-variant slot for
+GNU/Hurd-compatible systems. The binary exposes a trivial `State`
+machine (`start`/`stop`, `running` flag) plus a version print; it
+does **not** build or boot a kernel.
 
-Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) ecosystem.  
-Kernel subsystem component for SigmaOS microkernel
+The real kernel work lives in
+[SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel)
+(build) and
+[SigmaOS-kernel-image](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-image)
+(image assembly). This repo exists so distro-compat profiles can hang
+off a named variant without touching the core kernel repos.
 
-## Quickstart
+## Library
 
-```bash
-cargo test    # run deterministic AAA unit tests
-cargo check   # verify compilation
+- `State { running }` — `new()`, `start()`, `stop()` (errors on
+  double-start / stop-when-stopped)
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
 ```
 
-## Component Role
+Part of the SigmaOS multi-repository component ecosystem.
 
-This crate implements the `gnu` subsystem for SigmaOS:
-- Fully real Rust implementation (no stubs)
-- Fail-fast validation with typed errors
-- Deterministic unit tests (Arrange-Act-Assert pattern)
-- Single Responsibility, Modular, Zero-Copy where applicable
+## See Also
 
-## API
-
-```rust
-use sigmaos_kernel_gnu::*;
-// See src/lib.rs for full public API
-```
-
-## Documentation
-
-Full documentation is in the [SigmaOS GitHub Wiki → Kernel-Architecture](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki/Kernel-Architecture).
-
-## License
-
-GPL-2.0
+- [SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) — kernel build
+- [SigmaOS-system-profile](https://github.com/AaryanSinghChauhan09/SigmaOS-system-profile) — system profiles
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
