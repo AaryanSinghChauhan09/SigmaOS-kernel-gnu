@@ -3,7 +3,7 @@ name = "sigmaos_kernel_gnu"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS kernel-gnu component"
+description = "Gnu** — Kernel subsystem component for SigmaOS microkernel"
 
 [lib]
 name = "sigmaos_kernel_gnu"
